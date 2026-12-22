@@ -4,7 +4,7 @@ Tags: data retention, order history, woocommerce, privacy, gdpr
 Requires at least: 6.2
 Tested up to: 7.1
 Requires PHP: 7.4
-Stable tag: 1.2.4
+Stable tag: 1.2.5
 License: MIT
 License URI: https://opensource.org/licenses/MIT
 
@@ -107,6 +107,9 @@ date and who made it.
    the daily job, and the record of refused delays.
 
 == Changelog ==
+
+= 1.2.5 =
+* Changed: the accent colour of the plugin's screens is now violet, #6d4cf9, with white text on it measured at 5.2:1. Green is kept for the success state only.
 
 = 1.2.4 =
 * Changed: the tag "woocommerce" is replaced by "gdpr". Every plugin of this family is a WooCommerce plugin, so that tag discriminated nothing, and the directory allows only five.

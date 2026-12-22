@@ -276,3 +276,11 @@ laissé par la précédente — l'interrupteur se rend donc dans un
 `register_shutdown_function`, pas dans la section de nettoyage.
 
 **58 → 79 assertions, 24 → 31 injections.**
+
+## Couleur d'accent : violet #6d4cf9 (1.2.5, 22 décembre 2026)
+
+Le vert sarcelle (`#2bbdac` / `#1fa396`) est remplacé par le violet Dahu-Concept `#6d4cf9`
+dans `assets/css/ubac-ui.css`, identique dans les quinze extensions. Le texte posé dessus est
+blanc (5,2:1) ; l'encre sombre d'avant n'y passe plus (3,3:1). Le vert ne reste que pour
+l'état « terminé », où il signifie un succès. Les captures de la fiche montrent encore
+l'ancien vert : à refaire avant de publier cette version.
